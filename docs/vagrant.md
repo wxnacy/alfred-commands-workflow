@@ -54,7 +54,7 @@ vagrant package
 ```
 **打包 box，并指定包名"**
 ```
-vagrant package --ouput <box-name>
+vagrant package --output <box-name>
 ```
 ## vagrant reload
 **重新加载虚拟机配置**

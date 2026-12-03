@@ -1,4 +1,13 @@
+## grant all
+**创建用户**
+```
+grant all PRIVILEGES on *.* to username@'%' identified by 'password';
+```
 ## select *
+**查询 processlist，并查看某个用户连接情况**
+```
+select * from information_schema.processlist as t where t.USER like '%username%';
+```
 **查看正在执行的线程，并按 Time 倒排序，看看有没有执行时间特别长的线程**
 ```
 select * from information_schema.processlist where Command != 'Sleep' order by Time desc;

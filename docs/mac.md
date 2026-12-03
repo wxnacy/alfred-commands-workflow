@@ -3,6 +3,16 @@
 ```
 /System/Library/PrivateFrameworks/Apple80211.framework/Versions/A/Resources/airport scan
 ```
+## cd '/Users/wxnacy/Library/Mobile
+**进入 IBook 本地目录**
+```
+cd '/Users/wxnacy/Library/Mobile Documents/iCloud~com~apple~iBooks/Documents/'
+```
+## cd /Users/wxnacy/Documents/Alfred/Alfred.alfredpreferences/workflows/user.workflow.DEF9500C-7FE6-4FF8-BDA8-5239F16DE8DA/
+**进入本插件工作目录**
+```
+cd /Users/wxnacy/Documents/Alfred/Alfred.alfredpreferences/workflows/user.workflow.DEF9500C-7FE6-4FF8-BDA8-5239F16DE8DA/
+```
 ## defaults write
 **在文件夹不显示隐藏文件**
 ```
@@ -40,6 +50,16 @@ networksetup -setairportpower en0 off
 **启动 WIFI**
 ```
 networksetup -setairportpower en0 on
+```
+## open '/Users/wxnacy/Library/Mobile
+**打开 IBook 本地目录**
+```
+open '/Users/wxnacy/Library/Mobile Documents/iCloud~com~apple~iBooks/Documents/'
+```
+## open /Users/wxnacy/Documents/Alfred/Alfred.alfredpreferences/workflows/user.workflow.DEF9500C-7FE6-4FF8-BDA8-5239F16DE8DA/
+**打开本插件工作目录**
+```
+open /Users/wxnacy/Documents/Alfred/Alfred.alfredpreferences/workflows/user.workflow.DEF9500C-7FE6-4FF8-BDA8-5239F16DE8DA/
 ```
 ## system_profiler SPSoftwareDataType
 **系统软件总览**

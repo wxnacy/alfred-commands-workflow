@@ -27,10 +27,23 @@ docker exec -it <continer-name> /bin/bash
 ```
 docker image ls
 ```
+**查看镜像列表**
+```
+docker image ls
+```
+**删除所有名称为空的镜像**
+```
+docker image ls | grep none | awk '{print $3}' | xargs docker rmi
+```
 ## docker info
 **查看 docker 详情**
 ```
 docker info
+```
+## docker login
+**登录**
+```
+docker login
 ```
 ## docker logs
 **从最后 10 行开始实时查看日志**
@@ -50,10 +63,29 @@ docker ps
 ```
 docker ps -a
 ```
+**删除所有停止运作的容器**
+```
+docker ps -a | grep Exited | awk '{print $1}' | xargs docker rm
+```
+## docker pull
+**拉取镜像**
+```
+docker pull <image-name>[:tag-name]
+```
+## docker push
+**推送镜像**
+```
+docker push <image-name>[:tag-name]
+```
 ## docker restart
 **重启所有服务**
 ```
 docker restart `docker ps -a | awk '{print $1}'`
+```
+## docker tag
+**打标签**
+```
+docker tag <exist-image>[:tag-name] <new-image>[:tag-name]
 ```
 ## docker version
 **分别查看 client 和 server 的版本**
@@ -64,4 +96,9 @@ docker version
 **重新创建容器，并在后台运行**
 ```
 docker-compose up --force-recreate -d <name>
+```
+## systemctl restart
+**重启 Docker**
+```
+systemctl restart docker
 ```

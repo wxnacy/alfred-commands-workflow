@@ -40,12 +40,19 @@ def read_cmd(filename):
     return items
 
 BOOKMARKS_PATH = expanduser("~/Library/Application Support/Google/Chrome/Default/Bookmarks")
-with open(BOOKMARKS_PATH, 'r') as f:
-    chrome_bookmarks = json.loads(f.read())
+chrome_bookmarks = None
+
+def load_chrome_bookmarks():
+    """按需读取 Chrome 书签，避免在没有 Chrome 的环境（如 CI）导入失败"""
+    global chrome_bookmarks
+    if chrome_bookmarks is None:
+        with open(BOOKMARKS_PATH, 'r') as f:
+            chrome_bookmarks = json.loads(f.read())
+    return chrome_bookmarks
 
 def read_chrome():
 
-    items = chrome_bookmarks['roots']['bookmark_bar']['children']
+    items = load_chrome_bookmarks()['roots']['bookmark_bar']['children']
     res = []
 
     def _children(items):

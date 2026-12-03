@@ -101,3 +101,12 @@ git pull origin <branch-name>
 ```
 git pull origin master --allow-unrelated-histories
 ```
+## git submodule
+**初始化并更新库中的每个子模块**
+```
+git submodule update --init --recursive
+```
+**将子模块拉取最新提交**
+```
+git submodule update --recursive --remote
+```
