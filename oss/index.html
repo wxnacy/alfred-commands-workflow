@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html class="writer-html5" lang="en" >
+<head>
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+      <link rel="shortcut icon" href="../img/favicon.ico" />
+    <title>Oss - 常用命令</title>
+    <link rel="stylesheet" href="../css/theme.css" />
+    <link rel="stylesheet" href="../css/theme_extra.css" />
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/styles/github.min.css" />
+    
+      <script>
+        // Current page data
+        var mkdocs_page_name = "Oss";
+        var mkdocs_page_input_path = "oss.md";
+        var mkdocs_page_url = null;
+      </script>
+    
+    <!--[if lt IE 9]>
+      <script src="../js/html5shiv.min.js"></script>
+    <![endif]-->
+      <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/highlight.min.js"></script>
+      <script>hljs.highlightAll();</script> 
+</head>
+
+<body class="wy-body-for-nav" role="document">
+
+  <div class="wy-grid-for-nav">
+    <nav data-toggle="wy-nav-shift" class="wy-nav-side stickynav">
+    <div class="wy-side-scroll">
+      <div class="wy-side-nav-search">
+          <a href=".." class="icon icon-home"> 常用命令
+        </a><div role="search">
+  <form id ="rtd-search-form" class="wy-form" action="../search.html" method="get">
+      <input type="text" name="q" placeholder="Search docs" aria-label="Search docs" title="Type search term here" />
+  </form>
+</div>
+      </div>
+
+      <div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="Navigation menu">
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="..">首页</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="../docker/">Docker</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="../ffmpeg/">Ffmpeg</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="../git/">Git</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="../hexo/">Hexo</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="../javascript/">Javascript</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="../jupyter/">Jupyter</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="../mac/">Mac</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="../mysql/">Mysql</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="../nginx/">Nginx</a>
+                </li>
+              </ul>
+              <ul class="current">
+                <li class="toctree-l1 current"><a class="reference internal current" href="#">Oss</a>
+    <ul class="current">
+    </ul>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="../other/">Other</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="../python/">Python</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="../vagrant/">Vagrant</a>
+                </li>
+              </ul>
+      </div>
+    </div>
+    </nav>
+
+    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap">
+      <nav class="wy-nav-top" role="navigation" aria-label="Mobile navigation menu">
+          <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
+          <a href="..">常用命令</a>
+        
+      </nav>
+      <div class="wy-nav-content">
+        <div class="rst-content"><div role="navigation" aria-label="breadcrumbs navigation">
+  <ul class="wy-breadcrumbs">
+    <li><a href=".." class="icon icon-home" aria-label="Docs"></a></li>
+      <li class="breadcrumb-item active">Oss</li>
+    <li class="wy-breadcrumbs-aside">
+    </li>
+  </ul>
+  <hr/>
+</div>
+          <div role="main" class="document" itemscope="itemscope" itemtype="http://schema.org/Article">
+            <div class="section" itemprop="articleBody">
+              
+                <h2 id="httpshelpaliyuncomdocument_detail50452htmlspma2c4g11186623670211902e69evpbh9">https://help.aliyun.com/document_detail/50452.html?spm=a2c4g.11186623.6.702.11902e69EVPBh9</h2>
+<p><strong>文档地址</strong></p>
+<pre><code>https://help.aliyun.com/document_detail/50452.html?spm=a2c4g.11186623.6.702.11902e69EVPBh9
+</code></pre>
+<h2 id="ossutil-cp">ossutil cp</h2>
+<p><strong>上传文件夹</strong></p>
+<pre><code>ossutil cp -r &lt;dirname&gt; oss://&lt;bucketname&gt;/&lt;path&gt;
+</code></pre>
+<p><strong>上传所有文件格式为txt的文件</strong></p>
+<pre><code>ossutil cp -r &lt;dirname&gt; oss://&lt;bucketname&gt;/&lt;path&gt; --include &quot;*.txt&quot;
+</code></pre>
+<p><strong>上传所有文件名包含abc且不是jpg和txt格式的文件</strong></p>
+<pre><code>ossutil cp -r &lt;dirname&gt; oss://&lt;bucketname&gt;/&lt;path&gt; --include &quot;*abc*&quot; --exclude &quot;*.jpg&quot; --exclude &quot;*.txt&quot;
+</code></pre>
+<p><strong>上传文件时启用 100 个并发数</strong></p>
+<pre><code>ossutil cp -r &lt;dirname&gt; oss://&lt;bucketname&gt;/&lt;path&gt; --jobs 100
+</code></pre>
+<p><strong>仅上传当前目录下的文件，忽略子目录</strong></p>
+<pre><code>ossutil cp -r &lt;dirname&gt; oss://&lt;bucketname&gt;/&lt;path&gt; --only-current-dir
+</code></pre>
+<p><strong>上传文件夹并跳过相同文件</strong></p>
+<pre><code>ossutil cp -ru &lt;dirname&gt; oss://&lt;bucketname&gt;/&lt;path&gt;
+</code></pre>
+<p><strong>上传文件</strong></p>
+<pre><code>ossutil cp &lt;filename&gt; oss://&lt;bucketname&gt;/&lt;path&gt;
+</code></pre>
+<p><strong>下载文件</strong></p>
+<pre><code>ossutil cp oss://&lt;bucketname&gt;/&lt;path&gt; &lt;filename&gt;
+</code></pre>
+<p><strong>拷贝文件</strong></p>
+<pre><code>ossutil cp oss://&lt;bucketname&gt;/&lt;path&gt; oss://&lt;bucketname&gt;/&lt;path&gt;
+</code></pre>
+<h2 id="ossutil-ls">ossutil ls</h2>
+<p><strong>列举 Bucket</strong></p>
+<pre><code>ossutil ls
+</code></pre>
+<p><strong>列举指定Bucket下所有的Object</strong></p>
+<pre><code>ossutil ls oss://&lt;bucketname&gt;
+</code></pre>
+<h2 id="ossutil-rm">ossutil rm</h2>
+<p><strong>删除空Bucket</strong></p>
+<pre><code>ossutil rm oss://&lt;bucketname&gt; -b
+</code></pre>
+<p><strong>清除Bucket数据并删除Bucket</strong></p>
+<pre><code>ossutil rm oss://&lt;bucketname&gt; -bar
+</code></pre>
+<p><strong>删除单个Object</strong></p>
+<pre><code>ossutil rm oss://&lt;bucketname&gt;/&lt;object&gt;
+</code></pre>
+<p><strong>删除指定前缀的所有Object</strong></p>
+<pre><code>ossutil rm oss://&lt;bucketname&gt;/&lt;path&gt;/ -r
+</code></pre>
+              
+            </div>
+          </div><footer>
+    <div class="rst-footer-buttons" role="navigation" aria-label="Footer Navigation">
+        <a href="../nginx/" class="btn btn-neutral float-left" title="Nginx"><span class="icon icon-circle-arrow-left"></span> Previous</a>
+        <a href="../other/" class="btn btn-neutral float-right" title="Other">Next <span class="icon icon-circle-arrow-right"></span></a>
+    </div>
+
+  <hr/>
+
+  <div role="contentinfo">
+    <!-- Copyright etc -->
+  </div>
+
+  Built with <a href="https://www.mkdocs.org/">MkDocs</a> using a <a href="https://github.com/readthedocs/sphinx_rtd_theme">theme</a> provided by <a href="https://readthedocs.org">Read the Docs</a>.
+</footer>
+          
+        </div>
+      </div>
+
+    </section>
+
+  </div>
+
+  <div class="rst-versions" role="note" aria-label="Versions">
+  <span class="rst-current-version" data-toggle="rst-current-version">
+    
+    
+      <span><a href="../nginx/" style="color: #fcfcfc">&laquo; Previous</a></span>
+    
+    
+      <span><a href="../other/" style="color: #fcfcfc">Next &raquo;</a></span>
+    
+  </span>
+</div>
+    <script src="../js/jquery-3.6.0.min.js"></script>
+    <script>var base_url = "..";</script>
+    <script src="../js/theme_extra.js"></script>
+    <script src="../js/theme.js"></script>
+      <script src="../search/main.js"></script>
+    <script>
+        jQuery(function () {
+            SphinxRtdTheme.Navigation.enable(true);
+        });
+    </script>
+
+</body>
+</html>

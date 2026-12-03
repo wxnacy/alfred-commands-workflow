@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html class="writer-html5" lang="en" >
+<head>
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+      <link rel="shortcut icon" href="../img/favicon.ico" />
+    <title>Git - 常用命令</title>
+    <link rel="stylesheet" href="../css/theme.css" />
+    <link rel="stylesheet" href="../css/theme_extra.css" />
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/styles/github.min.css" />
+    
+      <script>
+        // Current page data
+        var mkdocs_page_name = "Git";
+        var mkdocs_page_input_path = "git.md";
+        var mkdocs_page_url = null;
+      </script>
+    
+    <!--[if lt IE 9]>
+      <script src="../js/html5shiv.min.js"></script>
+    <![endif]-->
+      <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/highlight.min.js"></script>
+      <script>hljs.highlightAll();</script> 
+</head>
+
+<body class="wy-body-for-nav" role="document">
+
+  <div class="wy-grid-for-nav">
+    <nav data-toggle="wy-nav-shift" class="wy-nav-side stickynav">
+    <div class="wy-side-scroll">
+      <div class="wy-side-nav-search">
+          <a href=".." class="icon icon-home"> 常用命令
+        </a><div role="search">
+  <form id ="rtd-search-form" class="wy-form" action="../search.html" method="get">
+      <input type="text" name="q" placeholder="Search docs" aria-label="Search docs" title="Type search term here" />
+  </form>
+</div>
+      </div>
+
+      <div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="Navigation menu">
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="..">首页</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="../docker/">Docker</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="../ffmpeg/">Ffmpeg</a>
+                </li>
+              </ul>
+              <ul class="current">
+                <li class="toctree-l1 current"><a class="reference internal current" href="#">Git</a>
+    <ul class="current">
+    </ul>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="../hexo/">Hexo</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="../javascript/">Javascript</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="../jupyter/">Jupyter</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="../mac/">Mac</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="../mysql/">Mysql</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="../nginx/">Nginx</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="../oss/">Oss</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="../other/">Other</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="../python/">Python</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="../vagrant/">Vagrant</a>
+                </li>
+              </ul>
+      </div>
+    </div>
+    </nav>
+
+    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap">
+      <nav class="wy-nav-top" role="navigation" aria-label="Mobile navigation menu">
+          <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
+          <a href="..">常用命令</a>
+        
+      </nav>
+      <div class="wy-nav-content">
+        <div class="rst-content"><div role="navigation" aria-label="breadcrumbs navigation">
+  <ul class="wy-breadcrumbs">
+    <li><a href=".." class="icon icon-home" aria-label="Docs"></a></li>
+      <li class="breadcrumb-item active">Git</li>
+    <li class="wy-breadcrumbs-aside">
+    </li>
+  </ul>
+  <hr/>
+</div>
+          <div role="main" class="document" itemscope="itemscope" itemtype="http://schema.org/Article">
+            <div class="section" itemprop="articleBody">
+              
+                <h2 id="git-add">git add</h2>
+<p><strong>将所有新增、修改的文件提交到索引中</strong></p>
+<pre><code>git add --ignore-removal .
+</code></pre>
+<p><strong>将所有新增、修改、删除的文件提交到索引中</strong></p>
+<pre><code>git add -A
+</code></pre>
+<p><strong>将所有修改、删除的文件提交到索引中</strong></p>
+<pre><code>git add -u
+</code></pre>
+<p><strong>将所有新增、修改、删除的文件提交到索引中</strong></p>
+<pre><code>git add .
+</code></pre>
+<h2 id="git-blame">git blame</h2>
+<p><strong>查看文件每行的最后提交人和时间</strong></p>
+<pre><code>git blame &lt;file&gt;
+</code></pre>
+<p><strong>查看文件某个方法的最后提交人和时间</strong></p>
+<pre><code>git blame &lt;file&gt; -L :&lt;funcname&gt;
+</code></pre>
+<p><strong>查看文件行数范围内的最后提交人和时间</strong></p>
+<pre><code>git blame &lt;file&gt; -L &lt;start&gt;,&lt;end&gt;
+</code></pre>
+<h2 id="git-branch">git branch</h2>
+<p><strong>查看所有分支，并显示版本信息</strong></p>
+<pre><code>git branch -v
+</code></pre>
+<h2 id="git-checkout">git checkout</h2>
+<p><strong>在本地创建远程分支</strong></p>
+<pre><code>git checkout -b &lt;local-branch-name&gt; origin/&lt;remote-branch-name&gt;
+</code></pre>
+<h2 id="git-clone">git clone</h2>
+<p><strong>clone 项目</strong></p>
+<pre><code>git clone &lt;giturl&gt;
+</code></pre>
+<p><strong>使用用户名密码 clone 项目</strong></p>
+<pre><code>git clone http://&lt;username&gt;:&lt;password&gt;@github.com/wxnacy/wgo.git
+</code></pre>
+<h2 id="git-config">git config</h2>
+<p><strong>全局模式缓存凭证 15 分钟</strong></p>
+<pre><code>git config --global credential.helper cache
+</code></pre>
+<p><strong>全局模式储存仓库凭证</strong></p>
+<pre><code>git config --global credential.helper store
+</code></pre>
+<p><strong>全局配置 git 邮箱</strong></p>
+<pre><code>git config --global user.email &quot;youremail@gmail.com&quot;
+</code></pre>
+<p><strong>全局配置 git 用户名</strong></p>
+<pre><code>git config --global user.name &quot;your name&quot;
+</code></pre>
+<p><strong>储存当前仓库凭证</strong></p>
+<pre><code>git config credential.helper store
+</code></pre>
+<h2 id="git-fetch">git fetch</h2>
+<p><strong>把远程分支拉到本地</strong></p>
+<pre><code>git fetch origin &lt;branch_name&gt;
+</code></pre>
+<h2 id="git-init">git init</h2>
+<p><strong>初始化当前目录为仓库</strong></p>
+<pre><code>git init
+</code></pre>
+<p><strong>创建 <repo_name> 仓库</strong></p>
+<pre><code>git init &lt;repo_name&gt;
+</code></pre>
+<h2 id="git-log">git log</h2>
+<p><strong>查看某人一段时间的提交记录，并显示详情</strong></p>
+<pre><code>git log --stat --author=&lt;pattern&gt; --after=&lt;date&gt; --before=&lt;date&gt;
+</code></pre>
+<h2 id="git-merge">git merge</h2>
+<p><strong>撤销所有合并操作</strong></p>
+<pre><code>git merge --abort
+</code></pre>
+<h2 id="git-pull">git pull</h2>
+<p><strong>拉取远程分支到本地</strong></p>
+<pre><code>git pull origin &lt;branch-name&gt;
+</code></pre>
+<p><strong>解决拉取项目到本地新仓库 fatal: refusing to merge unrelated histories 的问题</strong></p>
+<pre><code>git pull origin master --allow-unrelated-histories
+</code></pre>
+<h2 id="git-submodule">git submodule</h2>
+<p><strong>初始化并更新库中的每个子模块</strong></p>
+<pre><code>git submodule update --init --recursive
+</code></pre>
+<p><strong>将子模块拉取最新提交</strong></p>
+<pre><code>git submodule update --recursive --remote
+</code></pre>
+              
+            </div>
+          </div><footer>
+    <div class="rst-footer-buttons" role="navigation" aria-label="Footer Navigation">
+        <a href="../ffmpeg/" class="btn btn-neutral float-left" title="Ffmpeg"><span class="icon icon-circle-arrow-left"></span> Previous</a>
+        <a href="../hexo/" class="btn btn-neutral float-right" title="Hexo">Next <span class="icon icon-circle-arrow-right"></span></a>
+    </div>
+
+  <hr/>
+
+  <div role="contentinfo">
+    <!-- Copyright etc -->
+  </div>
+
+  Built with <a href="https://www.mkdocs.org/">MkDocs</a> using a <a href="https://github.com/readthedocs/sphinx_rtd_theme">theme</a> provided by <a href="https://readthedocs.org">Read the Docs</a>.
+</footer>
+          
+        </div>
+      </div>
+
+    </section>
+
+  </div>
+
+  <div class="rst-versions" role="note" aria-label="Versions">
+  <span class="rst-current-version" data-toggle="rst-current-version">
+    
+    
+      <span><a href="../ffmpeg/" style="color: #fcfcfc">&laquo; Previous</a></span>
+    
+    
+      <span><a href="../hexo/" style="color: #fcfcfc">Next &raquo;</a></span>
+    
+  </span>
+</div>
+    <script src="../js/jquery-3.6.0.min.js"></script>
+    <script>var base_url = "..";</script>
+    <script src="../js/theme_extra.js"></script>
+    <script src="../js/theme.js"></script>
+      <script src="../search/main.js"></script>
+    <script>
+        jQuery(function () {
+            SphinxRtdTheme.Navigation.enable(true);
+        });
+    </script>
+
+</body>
+</html>

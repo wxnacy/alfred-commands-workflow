@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html class="writer-html5" lang="en" >
+<head>
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+      <link rel="shortcut icon" href="../img/favicon.ico" />
+    <title>Vagrant - 常用命令</title>
+    <link rel="stylesheet" href="../css/theme.css" />
+    <link rel="stylesheet" href="../css/theme_extra.css" />
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/styles/github.min.css" />
+    
+      <script>
+        // Current page data
+        var mkdocs_page_name = "Vagrant";
+        var mkdocs_page_input_path = "vagrant.md";
+        var mkdocs_page_url = null;
+      </script>
+    
+    <!--[if lt IE 9]>
+      <script src="../js/html5shiv.min.js"></script>
+    <![endif]-->
+      <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/highlight.min.js"></script>
+      <script>hljs.highlightAll();</script> 
+</head>
+
+<body class="wy-body-for-nav" role="document">
+
+  <div class="wy-grid-for-nav">
+    <nav data-toggle="wy-nav-shift" class="wy-nav-side stickynav">
+    <div class="wy-side-scroll">
+      <div class="wy-side-nav-search">
+          <a href=".." class="icon icon-home"> 常用命令
+        </a><div role="search">
+  <form id ="rtd-search-form" class="wy-form" action="../search.html" method="get">
+      <input type="text" name="q" placeholder="Search docs" aria-label="Search docs" title="Type search term here" />
+  </form>
+</div>
+      </div>
+
+      <div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="Navigation menu">
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="..">首页</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="../docker/">Docker</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="../ffmpeg/">Ffmpeg</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="../git/">Git</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="../hexo/">Hexo</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="../javascript/">Javascript</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="../jupyter/">Jupyter</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="../mac/">Mac</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="../mysql/">Mysql</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="../nginx/">Nginx</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="../oss/">Oss</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="../other/">Other</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="../python/">Python</a>
+                </li>
+              </ul>
+              <ul class="current">
+                <li class="toctree-l1 current"><a class="reference internal current" href="#">Vagrant</a>
+    <ul class="current">
+    </ul>
+                </li>
+              </ul>
+      </div>
+    </div>
+    </nav>
+
+    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap">
+      <nav class="wy-nav-top" role="navigation" aria-label="Mobile navigation menu">
+          <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
+          <a href="..">常用命令</a>
+        
+      </nav>
+      <div class="wy-nav-content">
+        <div class="rst-content"><div role="navigation" aria-label="breadcrumbs navigation">
+  <ul class="wy-breadcrumbs">
+    <li><a href=".." class="icon icon-home" aria-label="Docs"></a></li>
+      <li class="breadcrumb-item active">Vagrant</li>
+    <li class="wy-breadcrumbs-aside">
+    </li>
+  </ul>
+  <hr/>
+</div>
+          <div role="main" class="document" itemscope="itemscope" itemtype="http://schema.org/Article">
+            <div class="section" itemprop="articleBody">
+              
+                <h2 id="vagrant-box">vagrant box</h2>
+<p><strong>查看所有 box 列表</strong></p>
+<pre><code>vagrant box list
+</code></pre>
+<p><strong>删除 box</strong></p>
+<pre><code>vagrant box remove &lt;box-name&gt;
+</code></pre>
+<p><strong>删除 box，并指定版本</strong></p>
+<pre><code>vagrant box remove &lt;box-name&gt; --box-version &lt;version&gt;
+</code></pre>
+<p><strong>更新 box 版本"</strong></p>
+<pre><code>vagrant box update
+</code></pre>
+<p><strong>更新指定 box 版本</strong></p>
+<pre><code>vagrant box update --box &lt;box-name&gt;
+</code></pre>
+<h2 id="vagrant-destroy">vagrant destroy</h2>
+<p><strong>销毁虚拟机，并对询问回答 yes"</strong></p>
+<pre><code>vagrant destroy -f
+</code></pre>
+<p><strong>销毁虚拟机"</strong></p>
+<pre><code>vagrant destroy [name|id]
+</code></pre>
+<h2 id="vagrant-global-status">vagrant global-status</h2>
+<p><strong>查看所有虚拟机状态</strong></p>
+<pre><code>vagrant global-status
+</code></pre>
+<h2 id="vagrant-halt">vagrant halt</h2>
+<p><strong>登陆虚拟机"</strong></p>
+<pre><code>vagrant halt
+</code></pre>
+<h2 id="vagrant-init">vagrant init</h2>
+<p><strong>在当前文件夹初始化 Vagrantfile</strong></p>
+<pre><code>vagrant init [name [url]]
+</code></pre>
+<p><strong>在当前文件夹初始化 centos7</strong></p>
+<pre><code>vagrant init centos/7
+</code></pre>
+<h2 id="vagrant-package">vagrant package</h2>
+<p><strong>打包 box"</strong></p>
+<pre><code>vagrant package
+</code></pre>
+<p><strong>打包 box，并指定包名"</strong></p>
+<pre><code>vagrant package --output &lt;box-name&gt;
+</code></pre>
+<h2 id="vagrant-reload">vagrant reload</h2>
+<p><strong>重新加载虚拟机配置</strong></p>
+<pre><code>vagrant reload
+</code></pre>
+<h2 id="vagrant-ssh">vagrant ssh</h2>
+<p><strong>登陆虚拟机"</strong></p>
+<pre><code>vagrant ssh
+</code></pre>
+<h2 id="vagrant-status">vagrant status</h2>
+<p><strong>当前虚拟机状态</strong></p>
+<pre><code>vagrant status
+</code></pre>
+<h2 id="vagrant-up">vagrant up</h2>
+<p><strong>启动虚拟机"</strong></p>
+<pre><code>vagrant up
+</code></pre>
+              
+            </div>
+          </div><footer>
+    <div class="rst-footer-buttons" role="navigation" aria-label="Footer Navigation">
+        <a href="../python/" class="btn btn-neutral float-left" title="Python"><span class="icon icon-circle-arrow-left"></span> Previous</a>
+    </div>
+
+  <hr/>
+
+  <div role="contentinfo">
+    <!-- Copyright etc -->
+  </div>
+
+  Built with <a href="https://www.mkdocs.org/">MkDocs</a> using a <a href="https://github.com/readthedocs/sphinx_rtd_theme">theme</a> provided by <a href="https://readthedocs.org">Read the Docs</a>.
+</footer>
+          
+        </div>
+      </div>
+
+    </section>
+
+  </div>
+
+  <div class="rst-versions" role="note" aria-label="Versions">
+  <span class="rst-current-version" data-toggle="rst-current-version">
+    
+    
+      <span><a href="../python/" style="color: #fcfcfc">&laquo; Previous</a></span>
+    
+    
+  </span>
+</div>
+    <script src="../js/jquery-3.6.0.min.js"></script>
+    <script>var base_url = "..";</script>
+    <script src="../js/theme_extra.js"></script>
+    <script src="../js/theme.js"></script>
+      <script src="../search/main.js"></script>
+    <script>
+        jQuery(function () {
+            SphinxRtdTheme.Navigation.enable(true);
+        });
+    </script>
+
+</body>
+</html>
